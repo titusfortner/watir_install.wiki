@@ -26,5 +26,5 @@ watir generate test User signup login logout
 ### Address Scaffolding
 
 ```
-watir generate scaffold Address first_name last_name line_1 line_2 city state zip_code country birthday note
+watir generate scaffold Address first_name last_name street_address secondary_address city state zip_code country birthday note
 ```
