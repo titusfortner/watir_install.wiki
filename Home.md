@@ -2,5 +2,5 @@
 
 ### Installation
 
-* Linux
-* Mac
+* [Linux Requirements](Install-Linux-Requirements)
+* [Mac Requirements](Install-Mac-Requirements)
