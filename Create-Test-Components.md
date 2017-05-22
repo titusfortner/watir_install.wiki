@@ -11,6 +11,12 @@ watir generate page SignIn email password
 watir generate page SignUp email password
 ```
 
+### User Tests
+
+```
+watir generate test User signup login logout
+```
+
 ### Address Scaffolding
 
 ```
