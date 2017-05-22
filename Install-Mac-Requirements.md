@@ -13,10 +13,10 @@ Copy and paste this into the terminal:
 ```
 brew install rbenv
 rbenv init
+touch ~/.bash_profile
+echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
+source ~/.bash_profile
 ```
-
-Follow the instructions in the terminal
-Restart terminal for changes to take effect
 
 Copy and paste this into the terminal:
 ```
