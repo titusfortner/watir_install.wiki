@@ -1,6 +1,6 @@
-Welcome to the watir_install wiki!
+# Get Your Feet Wet With Watir
 
-# Installation
+### Installation
 
 * Linux
 * Mac
