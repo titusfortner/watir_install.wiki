@@ -7,8 +7,8 @@ watir generate data User email password
 ### SignUp and SignIn Pages
 
 ```
-watir generate page SignIn email password
-watir generate page SignUp email password
+watir generate page SignUp:User email password --form true --url "http://localhost:3000/sign_up"
+watir generate page SignIn:User email password --form true --url "http://localhost:3000/sign_in"
 ```
 
 ### User Tests
