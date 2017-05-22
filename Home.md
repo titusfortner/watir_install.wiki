@@ -1,6 +1,6 @@
 # Get Your Feet Wet With Watir
 
-### Installation
+### Install OS Requirements
 
-* [Linux Requirements](Install-Linux-Requirements)
-* [Mac Requirements](Install-Mac-Requirements)
+* [Linux](Install-Linux-Requirements)
+* [Mac](Install-Mac-Requirements)
