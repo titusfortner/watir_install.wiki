@@ -4,6 +4,12 @@
 watir generate data User email password
 ```
 
+### Home Page
+
+```
+watir generate page Home current_user logout --url "http://localhost:3000"
+```
+
 ### SignUp and SignIn Pages
 
 ```
