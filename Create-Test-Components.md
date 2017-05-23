@@ -26,5 +26,5 @@ watir generate page SignIn:User email_address password --form true --url http://
 ### Address Scaffolding
 
 ```
-watir generate scaffold Address first_name last_name street_address secondary_address city state zip_code country birthday note --url http://localhost:3000/addresses
+watir generate scaffold Address first_name last_name street_address secondary_address city state zip_code --url http://localhost:3000/addresses
 ```
