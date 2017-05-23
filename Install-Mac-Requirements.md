@@ -20,6 +20,6 @@ source ~/.bash_profile
 
 Copy and paste this into the terminal:
 ```
-rbenv install 2.3.3
-rbenv local 2.3.3
+rbenv install 2.3.4
+rbenv local 2.3.4
 ```
