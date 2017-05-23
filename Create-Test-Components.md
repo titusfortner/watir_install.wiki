@@ -1,3 +1,9 @@
+### User Tests
+
+```
+watir generate test User signup login logout
+```
+
 ### User Data
 
 ```
@@ -15,12 +21,6 @@ watir generate page Home current_user logout --url http://localhost:3000
 ```
 watir generate page SignUp:User email_address password --form true --url http://localhost:3000/sign_up
 watir generate page SignIn:User email_address password --form true --url http://localhost:3000/sign_in
-```
-
-### User Tests
-
-```
-watir generate test User signup login logout
 ```
 
 ### Address Scaffolding
