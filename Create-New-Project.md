@@ -8,8 +8,8 @@ mkdir ~/workspace
 
 ```
 cd ~/workspace
-git clone git@github.com:titusfortner/address_book.git
-cd address_book
+git clone git@github.com:titusfortner/address_book.git address_book_app
+cd address_book_app
 gem install rails
 rails server
 ```
