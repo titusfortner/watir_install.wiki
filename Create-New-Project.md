@@ -11,6 +11,7 @@ cd ~/workspace
 git clone git@github.com:titusfortner/address_book.git address_book_app
 cd address_book_app
 gem install rails
+rails db:migrate
 rails server
 ```
 
