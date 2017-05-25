@@ -8,7 +8,6 @@ mkdir ~/workspace
 
 ```
 cd ~/workspace
-rbenv local 2.3.4
 git clone git@github.com:titusfortner/address_book.git address_book_app
 cd address_book_app
 gem install rails
@@ -20,6 +19,7 @@ rails server
 
 ```
 cd ~/workspace
+rbenv local 2.3.4
 gem install watir_install
 watir new address_book --base_url http://localhost.com:3000
 cd address_book
