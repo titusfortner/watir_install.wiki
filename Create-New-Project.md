@@ -8,6 +8,7 @@ mkdir ~/workspace
 
 ```
 cd ~/workspace
+rbenv local 2.3.4
 git clone git@github.com:titusfortner/address_book.git address_book_app
 cd address_book_app
 gem install rails
