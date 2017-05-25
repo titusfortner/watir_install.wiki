@@ -4,7 +4,7 @@
 mkdir ~/workspace
 ```
 
-### Run Test App
+### Run Test App (Optional)
 
 ```
 cd ~/workspace
@@ -22,4 +22,10 @@ cd ~/workspace
 gem install watir_install
 watir new address_book
 cd address_book
+```
+
+If you want to run on Heroku, use this command:
+
+```
+watir new address_book --base_url https://address-book-example.herokuapp.com/
 ```
