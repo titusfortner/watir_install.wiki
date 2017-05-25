@@ -13,14 +13,14 @@ watir generate data User email_address password
 ### Home Page
 
 ```
-watir generate page Home current_user logout --url http://localhost:3000
+watir generate page Home current_user logout --url /
 ```
 
 ### SignUp and SignIn Pages
 
 ```
-watir generate page SignUp:User email_address password --form true --url http://localhost:3000/sign_up
-watir generate page SignIn:User email_address password --form true --url http://localhost:3000/sign_in
+watir generate page SignUp:User email_address password --form true --url /sign_up
+watir generate page SignIn:User email_address password --form true --url /sign_in
 ```
 
 ### Address Scaffolding
