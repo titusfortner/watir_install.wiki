@@ -4,7 +4,7 @@
 mkdir ~/workspace
 ```
 
-### Run Test App (Optional)
+### Run Address Book Application Locally (Optional)
 
 ```
 cd ~/workspace
@@ -25,7 +25,7 @@ watir new address_book --base_url http://localhost.com:3000
 cd address_book
 ```
 
-If you want to run on Heroku instead of locally, use this command:
+If you want to run on Heroku instead of locally, use this command instead:
 
 ```
 watir new address_book --base_url https://address-book-example.herokuapp.com/
