@@ -6,7 +6,7 @@ From the Ruby on Rails Page:
 
 This is exactly what this project endeavors to accomplish:
 
-_Learning to build a modern automated test suite is daunting. Watir Installer makes it much easier and more fun. It includes everything you need to build reliable tests, and you can learn it with the support of our friendly community._
+_Learning to build a modern automated test suite is daunting. Watir Installer makes it much easier and more fun. It includes everything you need to build reliable tests, and you can learn it with the support of our enthusiastic and friendly community._
 
 ### Install OS Requirements
 
